@@ -1,2 +1,2 @@
-# MIRU_-
+# MIRU_TASK
 MIRU_과제
